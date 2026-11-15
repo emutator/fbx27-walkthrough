@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FBX 27 Walkthrough</title>
+<meta name="description" content="Walk Exhibit Hall B at the Prime Osborn Convention Center as laid out for FBX 27: booths, theater, VIP lounges and the main stage.">
+<meta name="theme-color" content="#0e0f12">
+<meta name="fbx27-build" content="06b7b5ed8e">
+<link rel="stylesheet" href="style.css?v=06b7b5ed8e">
+</head>
+<body>
+<canvas id="view" aria-label="3D view of Exhibit Hall B" tabindex="0"></canvas>
+
+<div id="crosshair" aria-hidden="true"></div>
+<div id="aim" class="chip" hidden></div>
+
+<header id="title" class="panel">
+  <h1>FBX 27 <span>Exhibit Hall B</span></h1>
+  <div class="tour">
+    <button id="prev" class="step" aria-label="Previous stop" title="Previous stop ([)">‹</button>
+    <p id="where">Main entrance</p>
+    <button id="next" class="step" aria-label="Next stop" title="Next stop (])">›</button>
+  </div>
+</header>
+
+<nav id="zones" class="panel" aria-label="Jump to a zone">
+  <div class="panel-head"><h2>Zones</h2><button id="zones-close" class="icon" aria-label="Close zones">×</button></div>
+  <ul id="zone-list"></ul>
+</nav>
+
+<aside id="map" class="panel" aria-label="Minimap">
+  <svg id="map-svg" role="img" aria-label="Hall B minimap, north up"></svg>
+  <div id="legend"></div>
+</aside>
+
+<section id="card" class="panel" hidden aria-live="polite">
+  <button id="card-close" class="icon" aria-label="Close booth info">×</button>
+  <p class="eyebrow" id="card-row"></p>
+  <h2 id="card-title"></h2>
+  <dl id="card-body"></dl>
+</section>
+
+<div id="toolbar">
+  <button id="btn-zones" class="tool" aria-controls="zones" aria-pressed="false">Zones</button>
+  <button id="btn-avail" class="tool" aria-pressed="false" title="Highlight available booths (H)">Available booths</button>
+  <button id="btn-map" class="tool" aria-pressed="true" title="Show or hide the minimap (M)">Map</button>
+  <button id="btn-help" class="tool" aria-controls="help" title="Controls">?</button>
+</div>
+
+<div id="joystick" aria-hidden="true"><div id="knob"></div></div>
+
+<section id="help" class="panel" hidden>
+  <button id="help-close" class="icon" aria-label="Close help">×</button>
+  <h2>Walk the hall</h2>
+  <ul class="desk">
+    <li><b>Click</b> the view to walk, then use <b>W A S D</b> or the arrow keys. Hold <b>Shift</b> to go faster.</li>
+    <li><b>Mouse</b> to look around. <b>Esc</b> frees the pointer.</li>
+    <li><b>Click a booth</b> for its details, or a gold ring to jump there.</li>
+    <li><b>[</b> and <b>]</b> (or the ‹ › arrows by the location) step through every stop.</li>
+    <li><b>H</b> highlights available booths, <b>M</b> toggles the map. Click the map to enlarge it.</li>
+  </ul>
+  <ul class="touch">
+    <li><b>Joystick</b> (bottom left) to walk.</li>
+    <li><b>Drag</b> anywhere else to look around.</li>
+    <li><b>Tap a booth</b> for its details, or a gold ring to jump there.</li>
+    <li><b>‹ ›</b> by the location step through every stop. <b>Zones</b> lists them all.</li>
+    <li><b>Tap the map</b> to enlarge it, then tap a gold dot to jump.</li>
+  </ul>
+  <p>Eye height is 5'3". Zone buttons and gold dots on the map jump straight to each area.</p>
+</section>
+
+<div id="toast" role="status" hidden></div>
+<div id="fade"></div>
+
+<div id="loading">
+  <div class="box">
+    <h1>FBX 27 <span>Exhibit Hall B</span></h1>
+    <div class="bar"><i id="progress"></i></div>
+    <p id="load-msg">Loading the hall…</p>
+  </div>
+</div>
+
+<script type="module" src="app.js?v=06b7b5ed8e"></script>
+</body>
+</html>
