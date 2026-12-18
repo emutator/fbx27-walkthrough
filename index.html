@@ -6,8 +6,8 @@
 <title>FBX 27 Walkthrough</title>
 <meta name="description" content="Walk Exhibit Hall B at the Prime Osborn Convention Center as laid out for FBX 27: booths, theater, VIP lounges and the main stage.">
 <meta name="theme-color" content="#0e0f12">
-<meta name="fbx27-build" content="1666f5a33d">
-<link rel="stylesheet" href="style.css?v=1666f5a33d">
+<meta name="fbx27-build" content="245519c463">
+<link rel="stylesheet" href="style.css?v=245519c463">
 </head>
 <body>
 <canvas id="view" aria-label="3D view of Exhibit Hall B" tabindex="0"></canvas>
@@ -44,7 +44,8 @@
   <a id="home" href="http://localhost:10048/" target="_top"><span aria-hidden="true">←</span> Back to FBXFest.com</a>
   <div class="tools">
   <button id="btn-zones" class="tool" aria-controls="zones" aria-pressed="false">Zones</button>
-  <button id="btn-avail" class="tool" aria-pressed="false" title="Highlight available booths (H)">Available booths</button>
+  <button id="btn-avail" class="tool" aria-pressed="false" title="Highlight available booths (H)"><span class="long">Available booths</span><span class="short">Available</span></button>
+  <button id="btn-util" class="tool" aria-pressed="false" title="Show water and electric connections (U)">Utilities</button>
   <button id="btn-map" class="tool" aria-pressed="true" title="Show or hide the minimap (M)">Map</button>
   <button id="btn-help" class="tool" aria-controls="help" title="Controls">?</button>
   </div>
@@ -59,7 +60,7 @@
     <li><b>Click the arrow</b> on the floor ahead, or press <b>↑</b>, to step forward. <b>↓</b> steps back, <b>← →</b> turn. Hold <b>Shift</b> for longer steps.</li>
     <li><b>Click a booth</b> for its details, or a gold ring to jump there.</li>
     <li><b>[</b> and <b>]</b> (or the ‹ › arrows by the location) step through every stop.</li>
-    <li><b>H</b> highlights available booths, <b>M</b> toggles the map. Click the map to enlarge it.</li>
+    <li><b>H</b> highlights available booths, <b>U</b> shows water and electric connections, <b>M</b> toggles the map. Click the map to enlarge it.</li>
   </ul>
   <ul class="touch">
     <li><b>Drag</b> to look around. <b>Pinch</b> to zoom.</li>
@@ -67,6 +68,7 @@
     <li><b>Tap a booth</b> for its details, or a gold ring to jump there.</li>
     <li><b>‹ ›</b> by the location step through every stop. <b>Zones</b> lists them all.</li>
     <li><b>Tap the map</b> to enlarge it, then tap a gold dot to jump.</li>
+    <li><b>Utilities</b> shows water and electric connections. Blue booths are near water.</li>
   </ul>
   <p>Eye height is 5'3". Zone buttons and gold dots on the map jump straight to each area.</p>
 </section>
@@ -82,6 +84,6 @@
   </div>
 </div>
 
-<script type="module" src="app.js?v=1666f5a33d"></script>
+<script type="module" src="app.js?v=245519c463"></script>
 </body>
 </html>
