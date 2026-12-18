@@ -12,7 +12,6 @@
 <body>
 <canvas id="view" aria-label="3D view of Exhibit Hall B" tabindex="0"></canvas>
 
-<div id="crosshair" aria-hidden="true"></div>
 <div id="aim" class="chip" hidden></div>
 
 <header id="title" class="panel">
@@ -48,21 +47,20 @@
   <button id="btn-help" class="tool" aria-controls="help" title="Controls">?</button>
 </div>
 
-<div id="joystick" aria-hidden="true"><div id="knob"></div></div>
-
 <section id="help" class="panel" hidden>
   <button id="help-close" class="icon" aria-label="Close help">×</button>
   <h2>Walk the hall</h2>
   <ul class="desk">
-    <li><b>Click</b> the view to walk, then use <b>W A S D</b> or the arrow keys. Hold <b>Shift</b> to go faster.</li>
-    <li><b>Mouse</b> to look around. <b>Esc</b> frees the pointer.</li>
+    <li><b>Drag</b> to look around. <b>Scroll</b> to zoom.</li>
+    <li><b>Click the floor</b> to walk there. The circle under the mouse shows where you'll go.</li>
+    <li><b>Click the arrow</b> on the floor ahead, or press <b>↑</b>, to step forward. <b>↓</b> steps back, <b>← →</b> turn. Hold <b>Shift</b> for longer steps.</li>
     <li><b>Click a booth</b> for its details, or a gold ring to jump there.</li>
     <li><b>[</b> and <b>]</b> (or the ‹ › arrows by the location) step through every stop.</li>
     <li><b>H</b> highlights available booths, <b>M</b> toggles the map. Click the map to enlarge it.</li>
   </ul>
   <ul class="touch">
-    <li><b>Joystick</b> (bottom left) to walk.</li>
-    <li><b>Drag</b> anywhere else to look around.</li>
+    <li><b>Drag</b> to look around. <b>Pinch</b> to zoom.</li>
+    <li><b>Tap the floor</b> to walk there, or tap the <b>arrow</b> ahead to step forward.</li>
     <li><b>Tap a booth</b> for its details, or a gold ring to jump there.</li>
     <li><b>‹ ›</b> by the location step through every stop. <b>Zones</b> lists them all.</li>
     <li><b>Tap the map</b> to enlarge it, then tap a gold dot to jump.</li>

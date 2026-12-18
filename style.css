@@ -32,7 +32,7 @@ html, body {
 canvas#view { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; outline: none; }
 button { font: inherit; color: inherit; cursor: pointer; touch-action: manipulation; }
 /* UI chrome: no text selection or iOS long-press callout while walking with a thumb. */
-.panel, #toolbar, #joystick { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+.panel, #toolbar { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
 #card dd { -webkit-user-select: text; user-select: text; }
 [hidden] { display: none !important; }
 
@@ -115,22 +115,11 @@ h2 { font-size: 14px; }
 .tool[aria-pressed="true"] { border-color: var(--gold); color: var(--gold-strong); }
 #btn-avail[aria-pressed="true"] { border-color: var(--available); color: #8be0a0; background: rgba(67,176,92,.18); }
 
-#crosshair {
-  position: fixed; left: 50%; top: 50%; width: 6px; height: 6px; margin: -3px 0 0 -3px; border-radius: 50%;
-  background: rgba(255,255,255,.85); box-shadow: 0 0 0 2px rgba(0,0,0,.35); pointer-events: none; display: none;
-}
-body.locked #crosshair, body.touch #crosshair { display: block; }
-#aim { position: fixed; left: 50%; top: calc(50% + 16px); transform: translateX(-50%); pointer-events: none; }
+#view { cursor: grab; }
+#view.dragging { cursor: grabbing; }
+/* Tooltip that follows the mouse over booths and jump rings. */
+#aim { position: fixed; left: 0; top: 0; pointer-events: none; z-index: 4; }
 .chip { background: var(--panel); border: 1px solid var(--line); border-radius: 999px; padding: 4px 10px; font-size: 12px; white-space: nowrap; }
-
-#joystick {
-  position: fixed; left: calc(24px + var(--safe-l)); bottom: calc(24px + var(--safe-b)); width: 124px; height: 124px;
-  border-radius: 50%; background: rgba(18,19,23,.45); border: 1px solid rgba(255,255,255,.22); display: none; touch-action: none;
-}
-#knob {
-  position: absolute; left: 50%; top: 50%; width: 52px; height: 52px; margin: -26px 0 0 -26px; border-radius: 50%;
-  background: rgba(240,201,122,.85); box-shadow: 0 2px 10px rgba(0,0,0,.4);
-}
 
 #help { left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(420px, calc(100vw - 2 * var(--gutter))); padding: 18px 20px; }
 #help-close { position: absolute; top: 8px; right: 8px; }
@@ -176,10 +165,8 @@ body.touch #help .desk { display: none; }
   #zone-list ul { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
   #zone-list button { min-height: 44px; }
   #card { left: var(--gutter); right: var(--gutter); width: auto; bottom: calc(var(--gutter) + var(--safe-b)); z-index: 6; }
-  /* Buttons stack on the right so the joystick keeps the bottom-left corner. */
+  /* Buttons stack on the right, clear of the arrow ahead. */
   #toolbar { flex-direction: column; align-items: flex-end; gap: 6px; }
   body.card-open #toolbar { display: none; }
   .tool { padding: 7px 11px; font-size: 13px; }
 }
-body.touch #joystick { display: block; }
-body.touch.card-open #joystick { display: none; }
